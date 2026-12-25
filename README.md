@@ -1,3 +1,3 @@
-# 2022 Microprocesory
+# 2022 Microprocessors
 
-Pracu ktoru som urobil pocas semestra. Su tu slidy a demaocvicenia z prednasok a projekt. Viac o projekte v jeho zlozke.
+Slides and demonstration seminars from Microprocessors class. Project within this repo contains implementation of traffic light microprocessor.
